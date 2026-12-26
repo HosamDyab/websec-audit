@@ -1,3 +1,5 @@
+![websec-audit, by Hosam Dyab](docs/banner.webp)
+
 # websec-audit
 
 [![CI](https://github.com/HosamDyab/websec-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/HosamDyab/websec-audit/actions/workflows/ci.yml)
@@ -73,6 +75,10 @@ Exit codes: `0` clean, `1` a finding reached `--fail-on`, `2` the target could n
 ## Limits
 
 It reads one page, does not run JavaScript, and does not test for injection or access control flaws. A clean report means the configuration looks sound, not that the application is secure. Audit only systems that you own or have permission to assess.
+
+## Tests
+
+![Test run of websec-audit, shortened](docs/tests.webp)
 
 ## Development
 
