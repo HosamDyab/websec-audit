@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "websec-audit"
+description = "Passive auditor for TLS, security headers, CSP, cookies and CORS"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Hosam Dyab" }]
+dynamic = ["version"]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[project.scripts]
+websec-audit = "websec_audit.cli:main"
+
+[tool.setuptools]
+packages = ["websec_audit"]
+
+[tool.setuptools.dynamic]
+version = { attr = "websec_audit.__version__" }
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
