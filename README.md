@@ -4,6 +4,8 @@
 
 A passive auditor for the browser-facing security of a website: TLS, security headers, Content-Security-Policy, cookies, CORS and version disclosure. It sends a few ordinary GET requests, no payloads, and has no dependencies outside the Python standard library.
 
+![websec-audit running in a terminal](docs/screenshot.webp)
+
 ## Install and run
 
 ```bash
